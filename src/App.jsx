@@ -9,7 +9,7 @@ export default function App() {
         <BrowserRouter>
             <Navbar />
             <Routes>
-                <Route path='' element={<HomePage />} />
+                <Route path='/' element={<HomePage />} />
             </Routes>
             <Footer />
         </BrowserRouter>
